@@ -45,10 +45,6 @@ export const headerData = {
       ]
     },
     {
-      text: 'Floworks AI ERP',
-      href: getPermalink('/floworks-ai-erp'),
-    },
-    {
       text: 'Blogs',
       href: getPermalink('/blog'),
     },
@@ -103,10 +99,6 @@ export const footerData = {
     {
       title: 'Services',
       links: [
-        {
-          text: 'Floworks AI ERP',
-          href: getPermalink('/floworks-ai-erp'),
-        },
         {
           text: 'ERP',
           href: getPermalink('/#solution-1'),
